@@ -3,7 +3,7 @@ name: Generate report
 on:
   push:
     branches:
-      - '**'
+      - 'main'
     paths:
       - 'p*/**'
   workflow_dispatch:
